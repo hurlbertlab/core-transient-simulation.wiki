@@ -14,11 +14,11 @@
   * Common species have higher net reproductive rates than rare species.
 * Community dynamics occur through birth-death-dispersal.
   * Communities have fixed carrying capacity.
-  * Deaths occur probabilistically according to age and habitat suitability.
-  * Open spaces are probabilistically occupied by new propagules each time step.
-  * Pool of available propagules determined by births and dispersal.
-    * Dispersal occurs within local dispersal kernal.
-    * Dispersal also occurs from from global species pool (open metacommunity).
+  * Order of processes: birth/emmigration - dispersal - establishment - death (Does order affect outcome?)
+    * Pool of available propagules determined by births and long-distance emmigration from global pool.
+    * Propagules move random direction & distance acording to dispersal kernal.
+    * Propagules arrving in each cell establish probabilistically according to niche and spaces available.
+    * Deaths occur probabilistically according to age and habitat suitability.
 * Initial metacommunity generated randomly, allowed to reach 'equilibrium'
   * Need a way to monitor simulation and verify that equilibrium reached 
 * Monitor population dynamics in set of cells
