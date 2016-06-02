@@ -11,3 +11,8 @@ Simulates single species dispersal across a suitability landscape allowing for: 
 
 Simulates neutral communities across landscape, including niche-filtering and dispersal limitation. From Smith & Lundholm (2010). Must be compiled using Rtools and packfor. See [this example](http://www.davidzeleny.net/anadat-r/doku.php/en:data:simul-spatial) for how to download and compile.
 
+**VirtualCom** (R)
+
+Simulation of community assembly including trait evolution. [Paper](http://dx.doi.org/10.1111/2041-210X.12364)
+
+
