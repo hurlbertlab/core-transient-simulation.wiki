@@ -1,0 +1,26 @@
+# Goals
+
+* Quantify misclassification of core/transient status.
+* Evaluate scale-dependence of core/transient proportion.
+* Evaluate effects of habitat heterogeneity on core/transient proportion.
+* Evaluate effects of community size and other parameters?
+
+# Features
+
+* Simulated on a grid with two habitat types.
+  * Grids generated randomly according to aggregation parameter.
+* Species assigned to be specialist or generalist (prefer one or both habitat types) and to be common or rare.
+  * Species preferring one type with have lower net reproductive rates in the less preferred habitat.
+  * Common species have higher net reproductive rates than rare species.
+* Community dynamics occur through birth-death-dispersal.
+  * Communities have fixed carrying capacity.
+  * Deaths occur probabilistically according to age and habitat suitability.
+  * Open spaces are probabilistically occupied by new propagules each time step.
+  * Pool of available propagules determined by births and dispersal.
+    * Dispersal occurs within local dispersal kernal.
+    * Dispersal also occurs from from global species pool (open metacommunity).
+* Initial metacommunity generated randomly, allowed to reach 'equilibrium'
+  * Need a way to monitor simulation and verify that equilibrium reached 
+* Monitor population dynamics in set of cells
+  * Classify species in each cell as core/transient
+  * Calculate mean abundance within each cell and globally across the metacommunity.
