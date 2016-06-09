@@ -15,4 +15,15 @@ Simulates neutral communities across landscape, including niche-filtering and di
 
 Simulation of community assembly including trait evolution. [Paper](http://dx.doi.org/10.1111/2041-210X.12364)
 
+**SpatialDemography** (R)
+
+Spatially explicit meta-community model with four life stages (dispersing, sessile non-reproductive (x2), sessile reproductive. [Paper](http://dx.doi.org/10.1111/ecog.02295)
+
+
+----------------------------------------------------------------------
+
+Existing simulations
+
+[A stochastic model for landscape patterns of biodiversity](http://dx.doi.org/10.1002/ecm.1223)
+
 
