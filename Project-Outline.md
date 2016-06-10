@@ -27,3 +27,4 @@
 
 # Additional features?
 * Non-constant death rates?
+* Species have same dispersal from both habitat types?
