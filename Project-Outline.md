@@ -24,3 +24,6 @@
 * Monitor population dynamics in set of cells
   * Classify species in each cell as core/transient
   * Calculate mean abundance within each cell and globally across the metacommunity.
+
+# Additional features?
+* Non-constant death rates?
