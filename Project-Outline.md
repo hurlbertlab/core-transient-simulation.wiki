@@ -24,6 +24,13 @@
 * Monitor population dynamics in set of cells
   * Classify species in each cell as core/transient
   * Calculate mean abundance within each cell and globally across the metacommunity.
+* Report summary statistics
+  * Report under perfect, imperfect, and biased sampling
+  * Species richness in different occupancy categories
+  * Rates of mis-categorization as core/transient.
+  * Abundance in different occupancy categories.
+  
+
 
 # Additional features?
 * Non-constant death rates?
