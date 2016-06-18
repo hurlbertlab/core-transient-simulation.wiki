@@ -1,6 +1,7 @@
 # Goals
 
 * Quantify misclassification of core/transient status.
+* Evaluate relationship between occupancy and abundance.
 * Evaluate scale-dependence of core/transient proportion.
 * Evaluate effects of habitat heterogeneity on core/transient proportion.
 * Evaluate effects of community size and other parameters?
