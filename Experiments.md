@@ -14,11 +14,11 @@
 * 100 runs for each set of parameters
 
 ## Experiment 1 
-**Dispersal distance and habitat spatial autocorrelation (heterogeneity)**
+**Dispersal distance, movement distance and habitat spatial autocorrelation (heterogeneity)**
 
-All possible combinations of:
+All possible combinations of choose one type of dispersal, one type of movements, and one level of spatial autocorrelation:
 
-* Types of dispersal
+* Types of dispersal or movement
   * For maxD in {1, 2, 4, 8, 16, 32}, there is P(x <= maxD) = 0.99 under Gaussian dispersal
   * Adjacent cell only dispersal with prob of leaving cell = 0, 0.5, 1
   * Uniform dispersal with max distance = 2*sqrt(32)
