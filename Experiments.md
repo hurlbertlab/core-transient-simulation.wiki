@@ -21,7 +21,7 @@ All possible combinations of choose one type of dispersal, one type of movements
 * Types of dispersal or movement
   * For maxD in {1, 2, 4, 8, 16, 32}, there is P(x <= maxD) = 0.99 under Gaussian dispersal
   * Adjacent cell only dispersal with prob of leaving cell = 0, 0.5, 1
-  * Uniform dispersal with max distance = 2*sqrt(32)
+  * Uniform dispersal with max distance = 32*sqrt(2)
 * Habitat spatial autocorrelation
   * Range of exponential variogram model set to 1, 2, 4, 8, 16
 
